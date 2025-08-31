@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="assets/img/icon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blade Up || Blog Page</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <link rel="stylesheet" href="assets/css/aos.css">
+    
+</head>
+<body class="bg-mainBg">
+    <!-- Header Area Start Here -->
+    <header class="py-5 border-b border-[#FFFFFF47]">
+        <div class="container xl:px-0 relative z-50">
+            <nav>
+                <div
+                class="flex justify-between items-center">
+                    <div>
+                        <a href="index.html">
+                            <img src="assets/img/logo.svg" alt="">
+                        </a>
+                    </div>
+
+                    <div class="xl:block hidden">
+                        <ul class="flex items-center gap-8">
+                            <li class="group relative w-max">
+                                <a href="index.html" class="text-base font-Inter font-normal leading-6 text-[#FFFFFFCC] transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500 hover:text-primaryColor">Home</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-[#FFFFFFCC] group-hover:w-full group-hover:bg-primaryColor"></span>
+                            
+                            </li>
+                            <li class="group relative w-max">
+                                <a href="about.html" class="text-base font-Inter font-normal leading-6 text-[#FFFFFFCC] transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500 hover:text-primaryColor">About Us</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-[#FFFFFFCC] group-hover:w-full group-hover:bg-primaryColor"></span>
+                            </li>
+                            <li class="group relative w-max">
+                                <a href="service.html" class="text-base font-Inter font-normal leading-6 text-[#FFFFFFCC] transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500 hover:text-primaryColor">Services</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-[#FFFFFFCC] group-hover:w-full group-hover:bg-primaryColor"></span>
+                            </li>
+                            <li class="group relative w-max">
+                                <a href="pricing.html" class="text-base font-Inter font-normal leading-6 text-[#FFFFFFCC] transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500 hover:text-primaryColor">Pricing</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-[#FFFFFFCC] group-hover:w-full group-hover:bg-primaryColor"></span>
+                            </li>
+                            <li class="py-1.5 group flex items-center relative" x-data="{ open: false }" @mouseenter="open = true" @mouseleave="open = false">
+                                <a href="#" onclick="event.preventDefault()" class="inline-flex items-center text-base font-Inter font-normal text-[#FFFFFFCC]  hover:transition hover:ease-in-out hover:duration-500 hover:text-primaryColor"
+                                    @click.prevent="open = !open" :class="{ 'text-LavenderIndigo': open }">
+                                    Pages
+                                    <svg :class="{ 'rotate-180': open }" class="ml-2 transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="11" height="6" fill="none" viewBox="0 0 11 6">
+                                        <path d="M1.5 1L5.5 5L9.5 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+
+                                <!-- Dropdown content  -->
+                                <ul id="dropdown" class="shadow-xl absolute left-0 top-8 w-auto py-2 list-none bg-white rounded-md hidden z-[999] group-hover:block border border-borderColor" :class="{ 'block': open, 'hidden': !open }">
+                                    <!-- Dropdown items (fixed like Home/About style) -->
+                                    <li class="relative w-max">
+                                        <a href="service-details.html"
+                                            class="peer block px-5 py-2 text-base font-Inter font-normal leading-6 text-mainBg transition-all ease-in-out duration-500 hover:text-spanColor">
+                                            Service Details Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-spanColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="team.html"
+                                            class="peer block px-5 py-2 text-base font-Inter font-normal leading-6 text-mainBg transition-all ease-in-out duration-500 hover:text-spanColor">
+                                            Team Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-spanColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="team-details.html"
+                                            class="peer block px-5 py-2 text-base font-Inter font-normal leading-6 text-mainBg transition-all ease-in-out duration-500 hover:text-spanColor">
+                                            Team Details Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-spanColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="blog.html"
+                                            class="peer block px-5 py-2 text-base font-Inter font-normal leading-6 text-mainBg transition-all ease-in-out duration-500 hover:text-spanColor">
+                                            Blog Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-spanColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="blog-details.html"
+                                            class="peer block px-5 py-2 text-base font-Inter font-normal leading-6 text-mainBg transition-all ease-in-out duration-500 hover:text-spanColor">
+                                            Blog Details Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-spanColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="faq.html"
+                                            class="peer block px-5 py-2 text-base font-Inter font-normal leading-6 text-mainBg transition-all ease-in-out duration-500 hover:text-spanColor">
+                                            FAQ Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-spanColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="contact.html"
+                                            class="peer block px-5 py-2 text-base font-Inter font-normal leading-6 text-mainBg transition-all ease-in-out duration-500 hover:text-spanColor">
+                                            Contact
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-spanColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="404.html"
+                                            class="peer block px-5 py-2 text-base font-Inter font-normal leading-6 text-mainBg transition-all ease-in-out duration-500 hover:text-spanColor">
+                                            404 Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-spanColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+                                </ul>
+                            </li>   
+                        </ul>
+                    </div>
+
+                    <!-- Menu button for mobile -->
+                    <div class="flex items-center xl:hidden sm:block">
+                        <button id="mobileMenuButton" class="focus:outline-none">
+                            
+
+                            
+                            <svg id="menuIcon" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+
+                                <!-- Open Icon (3 lines) -->
+                                <path id="menuOpenIcon" d="M4 5H20 M4 12H20 M4 19H20"
+                                    stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+
+                                <!-- Close Icon (X) -->
+                                <path id="menuCloseIcon" class="hidden"
+                                    d="M6 18L18 6M6 6l12 12"
+                                    stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+
+                            </svg>
+
+                        </button>
+                    </div>
+
+                    <div class="xl:flex hidden items-center gap-8">
+                        <a href="#" class="flex items-center gap-2 font-Inter font-normal text-primaryColor text-base leading-6">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M5.57568 2.21308L5.36464 1.73822C5.08037 1.09861 4.93822 0.7788 4.70431 0.55275C4.54991 0.403533 4.36821 0.28545 4.16914 0.20495C3.86756 0.0830079 3.51759 0.0830078 2.81765 0.0830078C1.77543 0.0830078 1.25433 0.0830079 0.848315 0.336033C0.59929 0.491216 0.361123 0.754683 0.231782 1.01805C0.0208815 1.44747 0.0687233 1.92057 0.164407 2.86677C0.958348 10.7183 5.28107 15.041 13.1326 15.835C14.0787 15.9306 14.5519 15.9785 14.9813 15.7675C15.2447 15.6382 15.5082 15.4 15.6633 15.151C15.9163 14.745 15.9163 14.2239 15.9163 13.1817C15.9163 12.4818 15.9163 12.1318 15.7944 11.8302C15.7139 11.6311 15.5958 11.4495 15.4466 11.295C15.2206 11.0611 14.9007 10.919 14.2612 10.6347L13.7862 10.4236C13.2258 10.1745 12.9456 10.05 12.6645 10.0264C12.3655 10.0012 12.0652 10.057 11.7952 10.1878C11.5412 10.3108 11.3244 10.5276 10.8907 10.9613C10.4641 11.388 10.2507 11.6013 9.97291 11.7269C9.70257 11.8491 9.32266 11.9011 9.02941 11.856C8.72807 11.8095 8.50657 11.6846 8.06357 11.4348C6.49316 10.549 5.45029 9.50612 4.56456 7.93579C4.31472 7.49279 4.1898 7.27129 4.14338 6.96996C4.09821 6.67671 4.15018 6.29676 4.27243 6.02641C4.39806 5.74858 4.61139 5.53525 5.03806 5.10859C5.47173 4.67491 5.68857 4.45807 5.81156 4.20419C5.9424 3.93415 5.99815 3.63387 5.97298 3.33487C5.94932 3.05377 5.82477 2.77353 5.57568 2.21308Z" fill="white"/>
+                            </svg>
+                            (312) 555-0198
+                        </a>
+                        <a href="contact.html" class="md:inline-block block font-Inter py-3 px-6 border border-borderColor rounded-lg bg-btnColor font-medium text-base leading-6 -tracking-[0.02em] text-primaryColor transition ease-in-out  md:w-auto w-full text-center duration-500 hover:transform hover:scale-105 hover:transition hover:ease-in-out hover:duration-500">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Menu -->
+                <div id="mobileMenu" class="border border-borderColor bg-white shadow-btn hidden rounded-lg my-2 mx-4 py-7 transition-height transition-all duration-1000 ease-in-out overflow-hidden absolute inset-x-0 top-[50px] z-[999]">
+                    <div class="">
+                        <ul class="dropdown flex flex-col gap-y-5 px-5">
+                            <li class="group relative w-max">
+                                <a href="index.html" class="text-base font-Inter font-normal leading-6 text-mainBg transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500 hover:text-spanColor">Home</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-maintext-mainBg group-hover:w-full group-hover:bg-spanColor"></span>
+                            
+                            </li>
+                            <li class="group relative w-max">
+                                <a href="about.html" class="text-base font-Inter font-normal leading-6 text-mainBg transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500 hover:text-spanColor">About Us</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-maintext-mainBg group-hover:w-full group-hover:bg-spanColor"></span>
+                            </li>
+                            <li class="group relative w-max">
+                                <a href="service.html" class="text-base font-Inter font-normal leading-6 text-mainBg transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500 hover:text-spanColor">Services</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-maintext-mainBg group-hover:w-full group-hover:bg-spanColor"></span>
+                            </li>
+                            <li class="group relative w-max">
+                                <a href="pricing.html" class="text-base font-Inter font-normal leading-6 text-mainBg transition ease-in-out duration-500 hover:transition hover:ease-in-out hover:duration-500 hover:text-spanColor">Pricing</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-maintext-mainBg group-hover:w-full group-hover:bg-spanColor"></span>
+                            </li>
+                            <li class=" group relative">
+                                <!-- Icon added here for the mobile menu -->
+                                <a href="javascript:void(0);" id="mobileFeaturesToggle" class=" pb-5 flex justify-between text-base font-Inter font-normal leading-6 text-mainBg transition ease-in-out duration-500 hover:text-spanColor hover:transition hover:ease-in-out hover:duration-500 items-center">
+                                    Pages
+                                    <svg id="mobileDropdownIcon" class="ml-2 transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="11" height="6" fill="none" viewBox="0 0 11 6">
+                                        <path d="M1.5 1L5.5 5L9.5 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                                <ul id="mobileDropdownMenu" class="hidden bg-bg mb-5 rounded-md shadow-2xl bg-white py-4">
+                                    <!-- Dropdown items -->
+                                    <li class="relative w-max">
+                                        <a href="service-details.html"
+                                            class="peer block px-5 py-2 text-base font-Inter font-normal leading-6 text-mainBg transition-all ease-in-out duration-500 hover:text-spanColor">
+                                            Service Details Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-spanColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="team.html"
+                                            class="peer block px-5 py-2 text-base font-Inter font-normal leading-6 text-mainBg transition-all ease-in-out duration-500 hover:text-spanColor">
+                                            Team Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-spanColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="team-details.html"
+                                            class="peer block px-5 py-2 text-base font-Inter font-normal leading-6 text-mainBg transition-all ease-in-out duration-500 hover:text-spanColor">
+                                            Team Details Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-spanColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="blog.html"
+                                            class="peer block px-5 py-2 text-base font-Inter font-normal leading-6 text-mainBg transition-all ease-in-out duration-500 hover:text-spanColor">
+                                            Blog Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-spanColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="blog-details.html"
+                                            class="peer block px-5 py-2 text-base font-Inter font-normal leading-6 text-mainBg transition-all ease-in-out duration-500 hover:text-spanColor">
+                                            Blog Details Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-spanColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="faq.html"
+                                            class="peer block px-5 py-2 text-base font-Inter font-normal leading-6 text-mainBg transition-all ease-in-out duration-500 hover:text-spanColor">
+                                            FAQ Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-spanColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="contact.html"
+                                            class="peer block px-5 py-2 text-base font-Inter font-normal leading-6 text-mainBg transition-all ease-in-out duration-500 hover:text-spanColor">
+                                            Contact
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-spanColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="404.html"
+                                            class="peer block px-5 py-2 text-base font-Inter font-normal leading-6 text-mainBg transition-all ease-in-out duration-500 hover:text-spanColor">
+                                            404 Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-spanColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="xl:hidden md:flex block justify-center gap-5 text-center mt-7 px-4">
+                        <a href="#" class="font-Inter font-normal text-mainBg text-base leading-6">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M5.57568 2.21308L5.36464 1.73822C5.08037 1.09861 4.93822 0.7788 4.70431 0.55275C4.54991 0.403533 4.36821 0.28545 4.16914 0.20495C3.86756 0.0830079 3.51759 0.0830078 2.81765 0.0830078C1.77543 0.0830078 1.25433 0.0830079 0.848315 0.336033C0.59929 0.491216 0.361123 0.754683 0.231782 1.01805C0.0208815 1.44747 0.0687233 1.92057 0.164407 2.86677C0.958348 10.7183 5.28107 15.041 13.1326 15.835C14.0787 15.9306 14.5519 15.9785 14.9813 15.7675C15.2447 15.6382 15.5082 15.4 15.6633 15.151C15.9163 14.745 15.9163 14.2239 15.9163 13.1817C15.9163 12.4818 15.9163 12.1318 15.7944 11.8302C15.7139 11.6311 15.5958 11.4495 15.4466 11.295C15.2206 11.0611 14.9007 10.919 14.2612 10.6347L13.7862 10.4236C13.2258 10.1745 12.9456 10.05 12.6645 10.0264C12.3655 10.0012 12.0652 10.057 11.7952 10.1878C11.5412 10.3108 11.3244 10.5276 10.8907 10.9613C10.4641 11.388 10.2507 11.6013 9.97291 11.7269C9.70257 11.8491 9.32266 11.9011 9.02941 11.856C8.72807 11.8095 8.50657 11.6846 8.06357 11.4348C6.49316 10.549 5.45029 9.50612 4.56456 7.93579C4.31472 7.49279 4.1898 7.27129 4.14338 6.96996C4.09821 6.67671 4.15018 6.29676 4.27243 6.02641C4.39806 5.74858 4.61139 5.53525 5.03806 5.10859C5.47173 4.67491 5.68857 4.45807 5.81156 4.20419C5.9424 3.93415 5.99815 3.63387 5.97298 3.33487C5.94932 3.05377 5.82477 2.77353 5.57568 2.21308Z" fill="white"/>
+                            </svg>
+                            (312) 555-0198
+                        </a>
+                        <a href="contact.html" class="md:mt-0 mt-5 md:inline-block block font-Inter py-3 px-6 rounded-lg bg-mainBg font-medium text-base leading-6 -tracking-[0.02em] text-primaryColor transition ease-in-out  md:w-auto w-full text-center duration-500 hover:transform hover:scale-105 hover:transition hover:ease-in-out hover:duration-500">Book Now</a>
+                    </div>
+                    
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- Header Area End Here -->
+
+
+    <!-- Banner Area Start Here -->
+    <section class="md:mt-20 mt-10">
+        <div
+            data-aos="fade-down"
+            data-aos-duration="1000"
+            data-aos-offset="20"
+            data-aos-once="true"
+        class="container">
+            <div>
+                <h4 class="font-Bebas_Neue font-normal md:text-[163px] text-60xl leading-60 md:leading-[153px] text-center -tracking-[0.02em] text-primaryColor">The bladeup Blog</h4>
+                <p class="lg:w-772 w-full mx-auto font-Inter font-normal text-lg leading-7 text-[#FFFFFFCC] pt-2 text-center -tracking-[0.02em]">Welcome to the BladeUp Barbershop Blog — your go-to source for style inspiration, grooming advice, and behind-the-scenes stories from Brooklyn’s favorite barbershop.</p>
+            
+                <div class="xl:w-626 w-full mx-auto mt-10">
+                    <form action="" class="flex md:flex-row flex-col justify-center gap-5">
+                        <input class="py-3 px-6 md:w-[448px] w-full border border-[#D6AD6047] bg-[#FFFFFF14] focus:outline-none rounded-lg text-[#FFFFFFCC] font-Inter text-lg leading-7 placeholder:text-[#FFFFFFCC]" type="text" placeholder="Email">
+                        <button  onclick="event.preventDefault()" class="md:inline-block block py-3 px-9 bg-spanColor text-primaryColor rounded-lg font-Inter font-semibold text-lg leading-7 md:w-auto w-full text-center -tracking-[0.02em] duration-500 hover:transform hover:scale-105 hover:transition hover:ease-in-out hover:duration-500">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Banner Area End Here -->
+
+    <!-- Blog Post Area Start Here -->
+    <section class="lg:mt-[150px] md:mt-20 mt-10">
+        <div
+            data-aos="fade-down"
+            data-aos-duration="1000"
+            data-aos-offset="20"
+            data-aos-once="true"
+        class="container">
+            <h4 class="font-Bebas_Neue font-normal md:text-80xl text-48xl leading-56 md:leading-[70px] -tracking-[0.02em] text-primaryColor">featured posts</h4>
+
+            <div class="grid md:grid-cols-2 grid-cols-1 gap-7 md:mt-10 mt-5">
+                <div class="bg-cardbg rounded-2xl px-3 pt-3 pb-7">
+                    <div class="relative">
+                        <img class="w-full" src="assets/img/blogPage/img-1.png" alt="">
+                        <span class="absolute bottom-4 left-4 bg-spanColor py-[2px] px-2.5 rounded-[100px] font-Inter font-normal text-sm leading-5 -tracking-[0.02em] text-primaryColor">Haircuts</span>
+                    </div>
+                    <div class="md:px-4 px-2">
+                        <span class="inline-block pt-7 font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC]">July 11, 2025</span>
+                        <h4><a href="blog-details.html" class="font-Bebas_Neue font-normal text-48xl leading-48 text-primaryColor -tracking-[0.02em] pt-2 block hover:text-spanColor hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">The Ultimate Guide to Men’s Haircuts in 2025</a></h4>
+                        <p class="font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC] pt-2">Discover the perfect haircut tailored to your personal style, face shape, and hair type — because one size never fits.</p>
+
+                        <div class="mt-7">
+                            <a href="blog-details.html" class="flex items-center justify-normal gap-2 font-Inter font-semibold md:text-base text-sm leading-5 md:leading-6 -tracking-[0.02em] text-primaryColor group">
+                                Read More
+                                <svg class="w-6 h-6 group-hover:transform group-hover:translate-x-2 transition ease-in-out duration-500 group-hover:transition group-hover:ease-in-out group-hover:duration-500" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M15.0001 17L20 12L15 7" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M4 12H20" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <div class="bg-cardbg rounded-2xl px-3 pt-3 pb-7">
+                    <div class="relative">
+                        <img class="w-full" src="assets/img/blogPage/img-2.png" alt="">
+                        <span class="absolute bottom-4 left-4 bg-spanColor py-[2px] px-2.5 rounded-[100px] font-Inter font-normal text-sm leading-5 -tracking-[0.02em] text-primaryColor">Fade Care</span>
+                    </div>
+                    <div class="md:px-4 px-2">
+                        <span class="inline-block pt-7 font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC]">July 11, 2025</span>
+                        <h4><a href="blog-details.html" class="font-Bebas_Neue font-normal text-48xl leading-48 text-primaryColor -tracking-[0.02em] pt-2 block hover:text-spanColor hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">How to Maintain Your Fade Between Appointments</a></h4>
+                        <p class="font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC] pt-2">Get expert tips to keep your fade looking fresh, clean, and camera-ready between barbershop visits — no touch-up tools required.</p>
+
+                        <div class="mt-7">
+                            <a href="blog-details.html" class="flex items-center justify-normal gap-2 font-Inter font-semibold md:text-base text-sm leading-5 md:leading-6 -tracking-[0.02em] text-primaryColor group">
+                                Read More
+                                <svg class="w-6 h-6 group-hover:transform group-hover:translate-x-2 transition ease-in-out duration-500 group-hover:transition group-hover:ease-in-out group-hover:duration-500" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M15.0001 17L20 12L15 7" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M4 12H20" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <div class="bg-cardbg rounded-2xl px-3 pt-3 pb-7">
+                    <div class="relative">
+                        <img class="w-full" src="assets/img/blogPage/img-3.png" alt="">
+                        <span class="absolute bottom-4 left-4 bg-spanColor py-[2px] px-2.5 rounded-[100px] font-Inter font-normal text-sm leading-5 -tracking-[0.02em] text-primaryColor">Product Picks</span>
+                    </div>
+                    <div class="md:px-4 px-2">
+                        <span class="inline-block pt-7 font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC]">July 11, 2025</span>
+                        <h4><a href="blog-details.html" class="font-Bebas_Neue font-normal text-48xl leading-48 text-primaryColor -tracking-[0.02em] pt-2 block hover:text-spanColor hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">Top 5 Hair Styling Products We Actually Use</a></h4>
+                        <p class="font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC] pt-2">Tried, tested, and trusted — discover the top styling products our barbers swear by and clients love for everyday grooming.</p>
+
+                        <div class="mt-7">
+                            <a href="blog-details.html" class="flex items-center justify-normal gap-2 font-Inter font-semibold md:text-base text-sm leading-5 md:leading-6 -tracking-[0.02em] text-primaryColor group">
+                                Read More
+                                <svg class="w-6 h-6 group-hover:transform group-hover:translate-x-2 transition ease-in-out duration-500 group-hover:transition group-hover:ease-in-out group-hover:duration-500" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M15.0001 17L20 12L15 7" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M4 12H20" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-cardbg rounded-2xl px-3 pt-3 pb-7">
+                    <div class="relative">
+                        <img class="w-full" src="assets/img/blogPage/img-4.png" alt="">
+                        <span class="absolute bottom-4 left-4 bg-spanColor py-[2px] px-2.5 rounded-[100px] font-Inter font-normal text-sm leading-5 -tracking-[0.02em] text-primaryColor">Team Spotlight</span>
+                    </div>
+                    <div class="md:px-4 px-2">
+                        <span class="inline-block pt-7 font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC]">July 11, 2025</span>
+                        <h4><a href="blog-details.html" class="font-Bebas_Neue font-normal text-48xl leading-48 text-primaryColor -tracking-[0.02em] pt-2 block hover:text-spanColor hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">Meet the Team: Behind the Blades at Bladeup</a></h4>
+                        <p class="font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC] pt-2">Meet the talented hands behind the chair — get to know the expert barbers who bring your favorite cuts, fades, and styles to life.</p>
+
+                        <div class="mt-7">
+                            <a href="blog-details.html" class="flex items-center justify-normal gap-2 font-Inter font-semibold md:text-base text-sm leading-5 md:leading-6 -tracking-[0.02em] text-primaryColor group">
+                                Read More
+                                <svg class="w-6 h-6 group-hover:transform group-hover:translate-x-2 transition ease-in-out duration-500 group-hover:transition group-hover:ease-in-out group-hover:duration-500" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M15.0001 17L20 12L15 7" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M4 12H20" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Blog Post Area Start Here -->
+
+    <!-- Blog Area Start Here -->
+    <section class="lg:mt-[150px] md:mt-20 mt-10">
+        <div
+            data-aos="fade-down"
+            data-aos-duration="1000"
+            data-aos-offset="20"
+            data-aos-once="true"
+        class="container">
+            <h4 class="font-Bebas_Neue font-normal md:text-80xl text-48xl leading-56 md:leading-[70px] -tracking-[0.02em] text-primaryColor">All Blog Posts</h4>
+            <div class="grid xl:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-7 mt-10">
+                <div class="bg-cardbg rounded-2xl px-3 pt-3 pb-7">
+                    <div class="relative">
+                        <img class="w-full" src="assets/img/blogPage/img-5.png" alt="">
+                        <span class="absolute bottom-4 left-4 bg-spanColor py-[2px] px-2.5 rounded-[100px] font-Inter font-normal text-sm leading-5 -tracking-[0.02em] text-primaryColor">Beard Care</span>
+                    </div>
+                    <div class="md:px-4 px-2">
+                        <span class="inline-block pt-7 font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC]">July 11, 2025</span>
+                        <h4><a href="blog-details.html" class="font-Bebas_Neue font-normal text-32xl leading-34 text-primaryColor -tracking-[0.02em] pt-2 block hover:text-spanColor hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">Beard Trim or Beard Sculpt? Here’s the Difference</a></h4>
+                        <p class="font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC] pt-2">Learn which service fits your style and beard goals easily.</p>
+
+                        <div class="mt-7">
+                            <a href="blog-details.html" class="flex items-center justify-normal gap-2 font-Inter font-semibold md:text-base text-sm leading-5 md:leading-6 -tracking-[0.02em] text-primaryColor group">
+                                Read More
+                                <svg class="w-6 h-6 group-hover:transform group-hover:translate-x-2 transition ease-in-out duration-500 group-hover:transition group-hover:ease-in-out group-hover:duration-500" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M15.0001 17L20 12L15 7" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M4 12H20" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-cardbg rounded-2xl px-3 pt-3 pb-7">
+                    <div class="relative">
+                        <img class="w-full" src="assets/img/blogPage/img-6.png" alt="">
+                        <span class="absolute bottom-4 left-4 bg-spanColor py-[2px] px-2.5 rounded-[100px] font-Inter font-normal text-sm leading-5 -tracking-[0.02em] text-primaryColor">Haircare Tips</span>
+                    </div>
+                    <div class="md:px-4 px-2">
+                        <span class="inline-block pt-7 font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC]">July 11, 2025</span>
+                        <h4><a href="blog-details.html" class="font-Bebas_Neue font-normal text-32xl leading-34 text-primaryColor -tracking-[0.02em] pt-2 block hover:text-spanColor hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">How Often Should You Get a Haircut?</a></h4>
+                        <p class="font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC] pt-2">The perfect schedule for clean, consistent looks for you.</p>
+
+                        <div class="mt-7">
+                            <a href="blog-details.html" class="flex items-center justify-normal gap-2 font-Inter font-semibold md:text-base text-sm leading-5 md:leading-6 -tracking-[0.02em] text-primaryColor group">
+                                Read More
+                                <svg class="w-6 h-6 group-hover:transform group-hover:translate-x-2 transition ease-in-out duration-500 group-hover:transition group-hover:ease-in-out group-hover:duration-500" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M15.0001 17L20 12L15 7" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M4 12H20" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-cardbg rounded-2xl px-3 pt-3 pb-7">
+                    <div class="relative">
+                        <img class="w-full" src="assets/img/blogPage/img-7.png" alt="">
+                        <span class="absolute bottom-4 left-4 bg-spanColor py-[2px] px-2.5 rounded-[100px] font-Inter font-normal text-sm leading-5 -tracking-[0.02em] text-primaryColor">Barber Culture</span>
+                    </div>
+                    <div class="md:px-4 px-2">
+                        <span class="inline-block pt-7 font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC]">July 11, 2025</span>
+                        <h4><a href="blog-details.html" class="font-Bebas_Neue font-normal text-32xl leading-34 text-primaryColor -tracking-[0.02em] pt-2 block hover:text-spanColor hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">The History of the Fade: From Military to Mainstream</a></h4>
+                        <p class="font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC] pt-2">How a bold cut became a global style statement in this modern era.</p>
+
+                        <div class="mt-7">
+                            <a href="blog-details.html" class="flex items-center justify-normal gap-2 font-Inter font-semibold md:text-base text-sm leading-5 md:leading-6 -tracking-[0.02em] text-primaryColor group">
+                                Read More
+                                <svg class="w-6 h-6 group-hover:transform group-hover:translate-x-2 transition ease-in-out duration-500 group-hover:transition group-hover:ease-in-out group-hover:duration-500" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M15.0001 17L20 12L15 7" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M4 12H20" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-cardbg rounded-2xl px-3 pt-3 pb-7">
+                    <div class="relative">
+                        <img class="w-full" src="assets/img/blogPage/img-9.png" alt="">
+                        <span class="absolute bottom-4 left-4 bg-spanColor py-[2px] px-2.5 rounded-[100px] font-Inter font-normal text-sm leading-5 -tracking-[0.02em] text-primaryColor">Beard Care</span>
+                    </div>
+                    <div class="md:px-4 px-2">
+                        <span class="inline-block pt-7 font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC]">July 11, 2025</span>
+                        <h4><a href="blog-details.html" class="font-Bebas_Neue font-normal text-32xl leading-34 text-primaryColor -tracking-[0.02em] pt-2 block hover:text-spanColor hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">Kids’ First Haircut? Here’s What to Expect</a></h4>
+                        <p class="font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC] pt-2">Learn which service fits your style and beard goals easily.</p>
+
+                        <div class="mt-7">
+                            <a href="blog-details.html" class="flex items-center justify-normal gap-2 font-Inter font-semibold md:text-base text-sm leading-5 md:leading-6 -tracking-[0.02em] text-primaryColor group">
+                                Read More
+                                <svg class="w-6 h-6 group-hover:transform group-hover:translate-x-2 transition ease-in-out duration-500 group-hover:transition group-hover:ease-in-out group-hover:duration-500" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M15.0001 17L20 12L15 7" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M4 12H20" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-cardbg rounded-2xl px-3 pt-3 pb-7">
+                    <div class="relative">
+                        <img class="w-full" src="assets/img/blogPage/img-8.png" alt="">
+                        <span class="absolute bottom-4 left-4 bg-spanColor py-[2px] px-2.5 rounded-[100px] font-Inter font-normal text-sm leading-5 -tracking-[0.02em] text-primaryColor">Haircare Tips</span>
+                    </div>
+                    <div class="md:px-4 px-2">
+                        <span class="inline-block pt-7 font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC]">July 11, 2025</span>
+                        <h4><a href="blog-details.html" class="font-Bebas_Neue font-normal text-32xl leading-34 text-primaryColor -tracking-[0.02em] pt-2 block hover:text-spanColor hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">Why a Hot Towel Shave is Still Worth It</a></h4>
+                        <p class="font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC] pt-2">The perfect schedule for clean, consistent looks for you.</p>
+
+                        <div class="mt-7">
+                            <a href="blog-details.html" class="flex items-center justify-normal gap-2 font-Inter font-semibold md:text-base text-sm leading-5 md:leading-6 -tracking-[0.02em] text-primaryColor group">
+                                Read More
+                                <svg class="w-6 h-6 group-hover:transform group-hover:translate-x-2 transition ease-in-out duration-500 group-hover:transition group-hover:ease-in-out group-hover:duration-500" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M15.0001 17L20 12L15 7" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M4 12H20" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-cardbg rounded-2xl px-3 pt-3 pb-7">
+                    <div class="relative">
+                        <img class="w-full" src="assets/img/blogPage/img-10.png" alt="">
+                        <span class="absolute bottom-4 left-4 bg-spanColor py-[2px] px-2.5 rounded-[100px] font-Inter font-normal text-sm leading-5 -tracking-[0.02em] text-primaryColor">Barber Culture</span>
+                    </div>
+                    <div class="md:px-4 px-2">
+                        <span class="inline-block pt-7 font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC]">July 11, 2025</span>
+                        <h4><a href="blog-details.html" class="font-Bebas_Neue font-normal text-32xl leading-34 text-primaryColor -tracking-[0.02em] pt-2 block hover:text-spanColor hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">Skin Care Tips Every Guy Should Know (Barber-Approved)</a></h4>
+                        <p class="font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC] pt-2">How a bold cut became a global style statement in this modern era.</p>
+
+                        <div class="mt-7">
+                            <a href="blog-details.html" class="flex items-center justify-normal gap-2 font-Inter font-semibold md:text-base text-sm leading-5 md:leading-6 -tracking-[0.02em] text-primaryColor group">
+                                Read More
+                                <svg class="w-6 h-6 group-hover:transform group-hover:translate-x-2 transition ease-in-out duration-500 group-hover:transition group-hover:ease-in-out group-hover:duration-500" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M15.0001 17L20 12L15 7" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M4 12H20" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-cardbg rounded-2xl px-3 pt-3 pb-7">
+                    <div class="relative">
+                        <img class="w-full" src="assets/img/blogPage/img-13.png" alt="">
+                        <span class="absolute bottom-4 left-4 bg-spanColor py-[2px] px-2.5 rounded-[100px] font-Inter font-normal text-sm leading-5 -tracking-[0.02em] text-primaryColor">Beard Care</span>
+                    </div>
+                    <div class="md:px-4 px-2">
+                        <span class="inline-block pt-7 font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC]">July 11, 2025</span>
+                        <h4><a href="blog-details.html" class="font-Bebas_Neue font-normal text-32xl leading-34 text-primaryColor -tracking-[0.02em] pt-2 block hover:text-spanColor hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">Our Favorite Celebrity Cuts & How to Ask for Them</a></h4>
+                        <p class="font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC] pt-2">Get inspired by today’s trending celebrity hairstyles very easily.</p>
+
+                        <div class="mt-7">
+                            <a href="blog-details.html" class="flex items-center justify-normal gap-2 font-Inter font-semibold md:text-base text-sm leading-5 md:leading-6 -tracking-[0.02em] text-primaryColor group">
+                                Read More
+                                <svg class="w-6 h-6 group-hover:transform group-hover:translate-x-2 transition ease-in-out duration-500 group-hover:transition group-hover:ease-in-out group-hover:duration-500" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M15.0001 17L20 12L15 7" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M4 12H20" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-cardbg rounded-2xl px-3 pt-3 pb-7">
+                    <div class="relative">
+                        <img class="w-full" src="assets/img/blogPage/img-12.png" alt="">
+                        <span class="absolute bottom-4 left-4 bg-spanColor py-[2px] px-2.5 rounded-[100px] font-Inter font-normal text-sm leading-5 -tracking-[0.02em] text-primaryColor">Haircare Tips</span>
+                    </div>
+                    <div class="md:px-4 px-2">
+                        <span class="inline-block pt-7 font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC]">July 11, 2025</span>
+                        <h4><a href="blog-details.html" class="font-Bebas_Neue font-normal text-32xl leading-34 text-primaryColor -tracking-[0.02em] pt-2 block hover:text-spanColor hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">6 Mistakes Guys Make with Their Beard</a></h4>
+                        <p class="font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC] pt-2">Avoid common beard blunders with expert tips from our team.</p>
+
+                        <div class="mt-7">
+                            <a href="blog-details.html" class="flex items-center justify-normal gap-2 font-Inter font-semibold md:text-base text-sm leading-5 md:leading-6 -tracking-[0.02em] text-primaryColor group">
+                                Read More
+                                <svg class="w-6 h-6 group-hover:transform group-hover:translate-x-2 transition ease-in-out duration-500 group-hover:transition group-hover:ease-in-out group-hover:duration-500" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M15.0001 17L20 12L15 7" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M4 12H20" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-cardbg rounded-2xl px-3 pt-3 pb-7">
+                    <div class="relative">
+                        <img class="w-full" src="assets/img/blogPage/img-11.png" alt="">
+                        <span class="absolute bottom-4 left-4 bg-spanColor py-[2px] px-2.5 rounded-[100px] font-Inter font-normal text-sm leading-5 -tracking-[0.02em] text-primaryColor">Barber Culture</span>
+                    </div>
+                    <div class="md:px-4 px-2">
+                        <span class="inline-block pt-7 font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC]">July 11, 2025</span>
+                        <h4><a href="blog-details.html" class="font-Bebas_Neue font-normal text-32xl leading-34 text-primaryColor -tracking-[0.02em] pt-2 block hover:text-spanColor hover:transition hover:ease-in-out hover:duration-500 transition ease-in-out duration-500">5 Signs It’s Time to Switch Your Barber</a></h4>
+                        <p class="font-Inter font-normal text-base leading-6 -tracking-[0.02em] text-[#FFFFFFCC] pt-2">Outdated cuts? Inconsistent fades? Here’s when to make the change.</p>
+
+                        <div class="mt-7">
+                            <a href="blog-details.html" class="flex items-center justify-normal gap-2 font-Inter font-semibold md:text-base text-sm leading-5 md:leading-6 -tracking-[0.02em] text-primaryColor group">
+                                Read More
+                                <svg class="w-6 h-6 group-hover:transform group-hover:translate-x-2 transition ease-in-out duration-500 group-hover:transition group-hover:ease-in-out group-hover:duration-500" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M15.0001 17L20 12L15 7" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M4 12H20" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagination Area Start Here -->
+            <div class="flex justify-between mt-10">
+                <div class="flex gap-3 items-center">
+                    <a href="#" class="w-11 h-11 rounded-lg bg-cardbg flex justify-center items-center font-Inter font-medium text-sm leading-5 text-primaryColor -tracking-[0.02em]">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8.9999 17L4 12L9 7" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M20 12H4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="font-Inter font-medium text-sm leading-5 text-[#FFFFFF80] -tracking-[0.02em]">Previous</a>
+                </div>
+
+                <div class="flex gap-3">
+                    <a href="#" class="w-11 h-11 rounded-lg bg-spanColor flex justify-center items-center font-Inter font-medium text-sm leading-5 text-primaryColor -tracking-[0.02em]">1</a>
+                    <a href="#" class="w-11 h-11 rounded-lg bg-cardbg flex justify-center items-center font-Inter font-medium text-sm leading-5 text-primaryColor -tracking-[0.02em]">2</a>
+                </div>
+
+                <div class="flex gap-3 items-center">
+                    <a href="#" class="font-Inter font-medium text-sm leading-5 text-primaryColor -tracking-[0.02em]">Next</a>
+                    <a href="#" class="rotate-180 w-11 h-11 rounded-lg bg-spanColor flex justify-center items-center font-Inter font-medium text-sm leading-5 text-primaryColor -tracking-[0.02em]">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8.9999 17L4 12L9 7" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M20 12H4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <!-- Pagination Area End Here -->
+        </div>
+    </section>
+    <!-- Blog Area End Here -->
+
+
+    <!-- Promo Area Start Here -->
+    <section class="lg:mt-[150px] md:mt-20 mt-10">
+        <div
+            data-aos="zoom-in"
+            data-aos-duration="1000"
+            data-aos-offset="20"
+            data-aos-once="true"
+        class="container">
+            <div class="relative bg-center bg-cover bg-no-repeat rounded-2xl" style="background-image: url('assets/img/faq.jpg');">
+                <div class="absolute bg-bg_gradient w-full h-full top-0 left-0"></div>
+                <div class="lg:py-[150px] md:py-20 py-7 relative z-40 md:px-10 px-7">
+                    <h4 class="font-Bebas_Neue font-normal md:text-left text-center md:text-[100px] text-48xl leading-48 md:leading-[90px] -tracking-[0.02em] text-primaryColor">Reserve Your Chair</h4>
+                    <p class="font-Inter font-normal md:text-left text-center md:text-lg text-base leading-6 md:leading-7 text-[#FFFFFFCC] pt-2 -tracking-[0.02em]">Schedule online to skip the wait. Quick, secure, and hassle-free.</p>
+                    <div class="mt-10">
+                        <a href="contact.html" class="md:inline-block block py-3 px-9 bg-spanColor text-primaryColor rounded-lg font-Inter font-semibold text-lg leading-7 md:w-auto w-full text-center -tracking-[0.02em] duration-500 hover:transform hover:scale-105 hover:transition hover:ease-in-out hover:duration-500">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Promo Area End Here -->
+
+
+    <!-- Footer Area Start Here -->
+    <section class="lg:mt-[150px] md:mt-20 mt-10 bg-cardbg">
+        <div 
+            data-aos="fade-down"
+            data-aos-duration="1000"
+            data-aos-offset="20"
+            data-aos-once="true"
+        class="container">
+            <div class="md:py-20 py-10">
+                <div class="flex xl:flex-row flex-col justify-between xl:gap-0 gap-10">
+                    <div class="lg:w-[310px] w-full">
+                        <a href="index.html">
+                            <img src="assets/img/footer-bg.svg" alt="">
+                        </a>
+                        <p class="pt-6 text-base leading-6 text-primaryColor font-Inter font-normal">Professional barbering with a modern touch. Classic cuts, sharp fades, and hot towel shaves — done right.</p>
+
+                        <div class="flex gap-3 mt-12">
+                            <a href="#" class="group border border-primaryColor border-opacity-10 bg-primaryColor bg-opacity-20 w-12 h-12 flex justify-center items-center rounded-lg transition ease-in-out duration-500 hover:bg-spanColor hover:transition hover:ease-in-out hover:duration-500">
+                                <svg width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9.34473 8.9995L9.86346 6.104H6.62096V4.225C6.62096 3.433 7.07375 2.6605 8.52608 2.6605H10V0.1955C10 0.1955 8.66262 0 7.38359 0C4.7135 0 2.96826 1.387 2.96826 3.8975V6.1045H0V9H2.96826V16H6.62096V9L9.34473 8.9995Z" fill="#FFFFFF"/>
+                                </svg>
+                            </a>
+
+                            <a href="#" class="group border border-primaryColor border-opacity-10 bg-primaryColor bg-opacity-20 w-12 h-12 flex justify-center items-center rounded-lg transition ease-in-out duration-500 hover:bg-spanColor hover:transition hover:ease-in-out hover:duration-500">
+                                    
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M8.00015 -0.000244141C5.82743 -0.000244141 5.55499 0.0089732 4.70168 0.0478909C3.85016 0.0867371 3.26861 0.221996 2.75973 0.419729C2.23365 0.624177 1.7875 0.897744 1.34275 1.34249C0.897988 1.78723 0.624421 2.23343 0.419997 2.7595C0.222217 3.26836 0.0870051 3.84991 0.0481112 4.70143C0.00919353 5.55474 0 5.82719 0 7.99991C0 10.1726 0.00919353 10.445 0.0481112 11.2983C0.0870051 12.1499 0.222217 12.7314 0.419997 13.2403C0.624445 13.7663 0.898012 14.2125 1.34275 14.6573C1.78752 15.102 2.23365 15.3756 2.75973 15.58C3.26861 15.7778 3.85016 15.913 4.70168 15.9519C5.55499 15.9908 5.82743 16 8.00015 16C10.1728 16 10.4453 15.9908 11.2986 15.9519C12.1501 15.913 12.7317 15.7778 13.2405 15.58C13.7666 15.3756 14.2127 15.102 14.6575 14.6573C15.1023 14.2125 15.3758 13.7663 15.5803 13.2403C15.778 12.7314 15.9133 12.1499 15.9521 11.2983C15.991 10.445 16.0003 10.1726 16.0003 7.99991C16.0003 5.82719 15.991 5.55474 15.9521 4.70143C15.9133 3.84991 15.778 3.26836 15.5803 2.7595C15.3758 2.23343 15.1023 1.78723 14.6575 1.34249C14.2127 0.897744 13.7666 0.624177 13.2405 0.419729C12.7317 0.221996 12.1501 0.0867371 11.2986 0.0478909C10.4453 0.0089732 10.1728 -0.000244141 8.00015 -0.000244141ZM8.00015 1.44121C10.1362 1.44121 10.3893 1.44938 11.2329 1.48787C12.0129 1.52343 12.4365 1.65376 12.7184 1.76332C13.0918 1.90846 13.3583 2.0818 13.6382 2.36175C13.9182 2.6417 14.0916 2.90822 14.2367 3.28163C14.3463 3.56353 14.4766 3.98715 14.5121 4.76715C14.5506 5.61074 14.5588 5.86377 14.5588 7.99989C14.5588 10.136 14.5506 10.389 14.5121 11.2326C14.4766 12.0126 14.3463 12.4362 14.2367 12.7181C14.0916 13.0916 13.9182 13.3581 13.6382 13.638C13.3583 13.918 13.0918 14.0913 12.7184 14.2365C12.4365 14.346 12.0129 14.4763 11.2329 14.5119C10.3894 14.5504 10.1364 14.5586 8.00013 14.5586C5.86385 14.5586 5.61089 14.5504 4.76739 14.5119C3.98737 14.4763 3.56378 14.346 3.2819 14.2365C2.90844 14.0913 2.64195 13.918 2.36202 13.638C2.08207 13.3581 1.9087 13.0916 1.76356 12.7181C1.654 12.4362 1.5237 12.0126 1.48811 11.2326C1.44962 10.389 1.44145 10.136 1.44145 7.99989C1.44145 5.86377 1.44962 5.61074 1.48811 4.76715C1.5237 3.98713 1.654 3.56353 1.76356 3.28165C1.9087 2.9082 2.08207 2.6417 2.362 2.36178C2.64195 2.0818 2.90846 1.90846 3.28187 1.76332C3.56378 1.65376 3.98739 1.52343 4.76739 1.48787C5.61098 1.44938 5.86402 1.44121 8.00013 1.44121" fill="#FFFFFF"/>
+                                    <path d="M7.99882 10.667C6.526 10.667 5.33208 9.47309 5.33208 8.00032C5.33208 6.5275 6.526 5.33358 7.99882 5.33358C9.4716 5.33358 10.6655 6.5275 10.6655 8.00032C10.6655 9.47309 9.4716 10.667 7.99882 10.667ZM7.99882 3.89212C5.7299 3.89212 3.89062 5.7314 3.89062 8.00032C3.89062 10.2692 5.7299 12.1085 7.99882 12.1085C10.2677 12.1085 12.107 10.2692 12.107 8.00032C12.107 5.7314 10.2677 3.89212 7.99882 3.89212ZM13.2293 3.72981C13.2293 4.26003 12.7995 4.68982 12.2693 4.68982C11.7391 4.68982 11.3093 4.26003 11.3093 3.72981C11.3093 3.19961 11.7391 2.76978 12.2693 2.76978C12.7995 2.76978 13.2293 3.19961 13.2293 3.72981Z"  fill="#FFFFFF"/>
+                                </svg>
+                            </a>
+
+                            <a href="#" class="group border border-primaryColor border-opacity-10 bg-primaryColor bg-opacity-20 w-12 h-12 flex justify-center items-center rounded-lg transition ease-in-out duration-500 hover:bg-spanColor hover:transition hover:ease-in-out hover:duration-500">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9.52165 6.77486L15.4777 0H14.066L8.89582 5.88229L4.76436 0H0L6.2466 8.896L0 16H1.41166L6.87244 9.78743L11.2356 16H16L9.52165 6.77486ZM7.58885 8.97371L6.95596 8.088L1.91986 1.04H4.08793L8.15117 6.728L8.78406 7.61371L14.0672 15.008H11.8991L7.58885 8.97371Z" fill="#FFFFFF"/>
+                                </svg>
+                            </a>
+
+                            <a href="#" class="group border border-primaryColor border-opacity-10 bg-primaryColor bg-opacity-20 w-12 h-12 flex justify-center items-center rounded-lg transition ease-in-out duration-500 hover:bg-spanColor hover:transition hover:ease-in-out hover:duration-500">
+                                
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M5.9432 5.5752H8.9144V7.0552C9.3424 6.204 10.44 5.4392 12.0888 5.4392C15.2496 5.4392 16 7.1336 16 10.2424V16H12.8V10.9504C12.8 9.18 12.372 8.1816 11.2824 8.1816C9.7712 8.1816 9.1432 9.2576 9.1432 10.9496V16H5.9432V5.5752ZM0.456 15.864H3.656V5.4392H0.456V15.864ZM4.1144 2.04C4.11452 2.30822 4.06132 2.57379 3.95791 2.82127C3.85449 3.06875 3.70292 3.29321 3.512 3.4816C3.12512 3.8661 2.60145 4.08132 2.056 4.08C1.51151 4.07963 0.989049 3.86496 0.6016 3.4824C0.411369 3.29337 0.260309 3.06866 0.157075 2.82115C0.0538412 2.57363 0.000463305 2.30818 0 2.04C0 1.4984 0.216 0.98 0.6024 0.5976C0.989508 0.214527 1.51219 -0.000239369 2.0568 2.00212e-07C2.6024 2.00212e-07 3.1256 0.2152 3.512 0.5976C3.8976 0.98 4.1144 1.4984 4.1144 2.04Z" fill="#FFFFFF"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="xl:w-[744px] w-full grid xl:grid-cols-3 md:grid-cols-2 grid-cols-1 xl:gap-20 gap-7">
+                        <div>
+                            <h4 class="font-Inter font-bold text-24xl leading-8 text-primaryColor -tracking-[0.03em] uppercase">Quick Links</h4>
+
+                            <ul class="mt-6">
+                                <li><a href="index.html" class="font-Inter font-normal text-base leading-6 text-primaryColor text-opacity-80">Home</a></li>
+                                <li class="pt-4"><a href="about.html" class="font-Inter font-normal text-base leading-6 text-primaryColor text-opacity-80">About Us</a></li>
+                                <li class="pt-4"><a href="service.html" class="font-Inter font-normal text-base leading-6 text-primaryColor text-opacity-80">Services</a></li>
+                                <li class="pt-4"><a href="pricing.html" class="font-Inter font-normal text-base leading-6 text-primaryColor text-opacity-80">Pricing</a></li>
+                                <li class="pt-4"><a href="index.html" class="font-Inter font-normal text-base leading-6 text-primaryColor text-opacity-80">Team</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="w-[223px]">
+                            <h4 class="font-Inter font-bold text-24xl leading-8 text-primaryColor -tracking-[0.03em] uppercase">hours</h4>
+
+                            <ul class="mt-6">
+                                <li class="font-Inter font-normal text-base leading-6 text-primaryColor text-opacity-80"><span class="inline-block font-semibold text-primaryColor">Mon–Fri:</span> 10:00 AM – 8:00 PM</li>
+                                <li class="pt-4 font-Inter font-normal text-base leading-6 text-primaryColor text-opacity-80"><span class="inline-block font-semibold text-primaryColor">Sat:</span> 9:00 AM – 7:00 PM</li>
+                                <li class="pt-4 font-Inter font-normal text-base leading-6 text-primaryColor text-opacity-80"><span class="inline-block font-semibold text-primaryColor">Sun:</span> Closed</li>
+                            </ul>
+
+                            <a href="contact.html" class="mt-6 md:inline-block block font-Inter py-3 px-6 border border-borderColor rounded-lg bg-btnColor font-medium text-base leading-6 -tracking-[0.02em] text-primaryColor transition ease-in-out duration-500">Get Directions</a>
+                    
+                        </div>
+
+                        <div class="w-[214px]">
+                            <h4 class="font-Inter font-bold text-24xl leading-8 text-primaryColor -tracking-[0.03em] uppercase">contact</h4>
+
+                            <ul class="mt-6">
+                                <li class="font-Inter font-normal text-base leading-6 text-primaryColor text-opacity-80"><span class="inline-block font-semibold text-primaryColor">Address</span> 123 Barber Ave, Dream City, LC 56789, United States</li>
+                                <li class="pt-4 font-Inter font-normal text-base leading-6 text-primaryColor text-opacity-80"><span class="inline-block font-semibold text-primaryColor">Phone:</span> +1 (800) 123-4567</li>
+                                <li class="pt-4 font-Inter font-normal text-base leading-6 text-primaryColor text-opacity-80"><span class="inline-block font-semibold text-primaryColor">Email: </span> info@demoemail.com</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer Area End Here -->
+
+    <!-- Copyright Area Start Here -->
+    <section>
+        <div 
+            data-aos="fade-down"
+            data-aos-duration="1000"
+            data-aos-offset="20"
+            data-aos-once="true"
+        class="container">
+            <div class="justify-between flex md:flex-row flex-col md:gap-0 gap-4 md:items-center py-7">
+                <p class="font-Inter md:text-left text-center font-normal text-base leading-6 text-primaryColor text-opacity-80">&copy;2025 company all rights reserved.</p>
+                <div class="flex gap-5 items-center md:justify-normal justify-between">
+                    <a href="#" class="font-Inter font-normal text-base leading-6 text-primaryColor text-opacity-80">Terms & conditions</a>
+                    <a href="#" class="font-Inter font-normal text-base leading-6 text-primaryColor text-opacity-80">Privacy policy</a>
+            
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Copyright Area End Here -->
+
+    <script src="assets/js/alpine.min.js" defer></script>
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/aos.js"></script>
+    <script src="assets/js/aos_script.js"></script>
+</body>
+</html>
